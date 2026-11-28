@@ -2136,10 +2136,10 @@
     "animals": [
      {
       "sp": "Red Deer",
-      "grade": "6",
-      "rating": "224",
+      "grade": "8",
+      "rating": "262",
       "solo": false,
-      "shot": true
+      "shot": false
      },
      {
       "sp": "Red Deer",
