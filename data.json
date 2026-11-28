@@ -1177,9 +1177,9 @@
      {
       "sp": "Red Deer",
       "grade": "5",
-      "rating": "138",
+      "rating": "176",
       "solo": false,
-      "shot": true
+      "shot": false
      }
     ]
    },
