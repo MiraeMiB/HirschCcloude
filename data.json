@@ -246,9 +246,9 @@
      {
       "sp": "Red Deer",
       "grade": "8",
-      "rating": "260",
+      "rating": "197",
       "solo": false,
-      "shot": true
+      "shot": false
      }
     ],
     "type": "diamant"
