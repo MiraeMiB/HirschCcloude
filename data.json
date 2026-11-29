@@ -102,9 +102,9 @@
     "animals": [
      {
       "sp": "Red Deer",
-      "grade": "6",
-      "rating": "207",
-      "shot": true
+      "grade": "5",
+      "rating": "189",
+      "shot": false
      },
      {
       "sp": "Red Deer",
