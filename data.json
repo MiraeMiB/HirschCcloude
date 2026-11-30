@@ -1158,7 +1158,7 @@
       "grade": "8",
       "rating": "248",
       "solo": false,
-      "shot": false
+      "shot": true
      },
      {
       "sp": "Red Deer",
@@ -1172,7 +1172,7 @@
       "grade": "4",
       "rating": "151",
       "solo": false,
-      "shot": false
+      "shot": true
      }
     ]
    },
