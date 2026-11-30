@@ -133,7 +133,6 @@ body.nonames .lbl{display:none}
 <nav id="tabs"><div id="tl"></div><div id="tools"><button id="gb">GitHub sync</button><button id="bk">Záloha</button></div></nav>
 <div id="app">
 <aside>
- <div class="row" style="justify-content:space-between"><h1 id="mt">Hirschfelden – stáda</h1></div>
  <small id="gst" style="color:var(--mu)">Sync nenastavený</small>
  <div class="row"><button id="addb" class="pri">+ Stádo</button></div>
  <div id="flt"><h2 id="fsum">Filtre</h2><div><h2>Typ značky</h2><div id="tchips" class="row"></div><h2>Grade</h2><div id="gchips" class="row"></div><div class="row" style="margin-top:8px;gap:6px"><button class="chip" id="hs">Skryť solo</button><button class="chip" id="hn">Skryť normal</button><button class="chip" id="hnm">Skryť názvy</button></div><button id="fr" style="margin-top:8px">Zrušiť všetky filtre</button></div></div>
@@ -274,7 +273,7 @@ function select(id,center){sel=id;const h=herds.find(x=>x.id===id);
  renderAll()}
 function renderT(){
  const T=[["stan","Stan","#39ff14"],["diamant","Great One","#e6c200"],["otaznik","Otáznik","#ff8c00"]];
- $("tchips").innerHTML=T.map(([k,n,c])=>`<button class="chip ${tAct.has(k)?"on":""}" data-k="${k}"><i style="background:${c}"></i>${n}</button>`).join("")+(tAct.size?`<button class="chip" data-k="">Zobraziť všetko</button>`:"");
+ $("tchips").innerHTML=T.map(([k,n,c])=>`<button class="chip ${tAct.has(k)?"on":""}" data-k="${k}"><i style="background:${c}"></i>${n}</button>`).join("");
  $("tchips").querySelectorAll("button").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(!k)tAct.clear();else tAct.has(k)?tAct.delete(k):tAct.add(k);renderAll()})}
 function renderF(){const n=tAct.size+act.size+gAct.size+(hideSolo?1:0)+(hideNorm?1:0);
  $("fsum").textContent="Filtre"+(n?" ("+n+" aktívne)":"");$("fsum").style.color=n?"var(--ac)":"";$("hs").classList.toggle("on",hideSolo);$("hn").classList.toggle("on",hideNorm)}
@@ -301,9 +300,9 @@ function setMap(k){
  if(pend)$("mno").click();
  DB[cur]=herds;cur=k;herds=DB[k]||(DB[k]=[]);sel=null;SP=spOf(k);act.clear();gAct.clear();
  try{localStorage.setItem("cotw-cur",cur)}catch(e){}
- setAdd(null);$("mt").textContent=curMap().n+" – stáda";renderTabs();
+ setAdd(null);renderTabs();
  $("nomap").style.display="none";img.src=curMap().s}
-renderTabs();$("mt").textContent=curMap().n+" – stáda";
+renderTabs();
 img.onload=init;img.onerror=noMap;
 $("sall").onclick=()=>{(ANI[cur]||[]).forEach(r=>act.add(r[0]));renderAll()};
 $("snone").onclick=()=>{act.clear();renderAll()};
