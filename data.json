@@ -239,9 +239,9 @@
      {
       "sp": "Red Deer",
       "grade": "7",
-      "rating": "212",
+      "rating": "220",
       "solo": false,
-      "shot": true
+      "shot": false
      },
      {
       "sp": "Red Deer",
