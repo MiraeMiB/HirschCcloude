@@ -1799,7 +1799,7 @@
       "grade": "7",
       "rating": "228",
       "solo": false,
-      "shot": false
+      "shot": true
      }
     ]
    },
