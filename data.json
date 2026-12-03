@@ -2819,6 +2819,23 @@
       "shot": false
      }
     ]
+   },
+   {
+    "id": "1796336114694",
+    "x": 0.8497986652065724,
+    "y": 0.400740390197444,
+    "type": "stado",
+    "title": "Nové stádo",
+    "note": "",
+    "animals": [
+     {
+      "sp": "Red Fox",
+      "grade": "",
+      "rating": "",
+      "solo": false,
+      "shot": false
+     }
+    ]
    }
   ]
  }
