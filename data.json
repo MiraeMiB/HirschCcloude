@@ -2513,6 +2513,24 @@
   ],
   "layton": [],
   "teawaroa": [],
-  "emerald": []
+  "emerald": [
+   {
+    "id": "1796333425388",
+    "x": 0.6712407316605749,
+    "y": 0.12369747458149738,
+    "type": "stado",
+    "title": "Nové stádo",
+    "note": "",
+    "animals": [
+     {
+      "sp": "Feral Goat",
+      "grade": "",
+      "rating": "",
+      "solo": false,
+      "shot": false
+     }
+    ]
+   }
+  ]
  }
 }
