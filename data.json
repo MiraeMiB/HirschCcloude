@@ -3236,7 +3236,24 @@
     "note": "",
     "animals": [
      {
-      "sp": "Feral Goat",
+      "sp": "Red Fox",
+      "grade": "",
+      "rating": "",
+      "solo": false,
+      "shot": false
+     }
+    ]
+   },
+   {
+    "id": "1796479584494",
+    "x": 0.48656043257555104,
+    "y": 0.6702749853007067,
+    "type": "stado",
+    "title": "Nové stádo",
+    "note": "",
+    "animals": [
+     {
+      "sp": "Red Fox",
       "grade": "",
       "rating": "",
       "solo": false,
